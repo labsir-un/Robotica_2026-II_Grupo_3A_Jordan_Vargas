@@ -1,0 +1,102 @@
+Global Integer i
+Global Integer RutaA(30)
+Global Integer RutaB(30)
+
+	Function main
+	Motor On
+	Power High
+	Accel 50, 50
+	Speed 50
+	' Origen = posicion 1,
+	' PuntoX = posicion6,
+	' PuntY = posicion25,
+	Pallet 1, Origen, PuntoX, PuntoY, 6, 5
+	Call CargarRutas
+	Off DO_09
+	Home
+	For i = 1 To 29
+		Call MoverHuevo(RutaA(i), RutaA(i + 1))
+		Call MoverHuevo(RutaB(i), RutaB(i + 1))
+	Next
+	Off DO_09
+	Home
+	
+Fend
+
+Function MoverHuevo(desde As Integer, hasta As Integer)
+	Jump Pallet(1, desde)
+	On DO_09
+	Wait 0.5
+	Jump Pallet(1, hasta)
+	Off DO_09
+	Wait 0.5
+Fend
+
+Function CargarRutas
+	' Huevo A 
+	RutaA(1) = 1
+	RutaA(2) = 14
+	RutaA(3) = 25
+	RutaA(4) = 21
+	RutaA(5) = 29
+	RutaA(6) = 18
+	RutaA(7) = 5
+	RutaA(8) = 9
+	RutaA(9) = 13
+	RutaA(10) = 2
+	RutaA(11) = 10
+	RutaA(12) = 6
+	RutaA(13) = 17
+	RutaA(14) = 30
+	RutaA(15) = 22
+	RutaA(16) = 26
+	RutaA(17) = 15
+	RutaA(18) = 7
+	RutaA(19) = 3
+	RutaA(20) = 11
+	RutaA(21) = 24
+	RutaA(22) = 28
+	RutaA(23) = 20
+	RutaA(24) = 16
+	RutaA(25) = 27
+	RutaA(26) = 19
+	RutaA(27) = 8
+	RutaA(28) = 4
+	RutaA(29) = 12
+	RutaA(30) = 23
+	
+	' Huevo B 
+	
+	RutaB(1) = 30
+	RutaB(2) = 17
+	RutaB(3) = 6
+	RutaB(4) = 10
+	RutaB(5) = 2
+	RutaB(6) = 13
+	RutaB(7) = 26
+	RutaB(8) = 22
+	RutaB(9) = 18
+	RutaB(10) = 29
+	RutaB(11) = 21
+	RutaB(12) = 25
+	RutaB(13) = 14
+	RutaB(14) = 1
+	RutaB(15) = 9
+	RutaB(16) = 5
+	RutaB(17) = 16
+	RutaB(18) = 24
+	RutaB(19) = 28
+	RutaB(20) = 20
+	RutaB(21) = 7
+	RutaB(22) = 3
+	RutaB(23) = 11
+	RutaB(24) = 15
+	RutaB(25) = 4
+	RutaB(26) = 12
+	RutaB(27) = 23
+	RutaB(28) = 27
+	RutaB(29) = 19
+	RutaB(30) = 8
+Fend
+
+
