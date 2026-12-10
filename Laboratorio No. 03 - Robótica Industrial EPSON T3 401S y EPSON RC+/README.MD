@@ -55,8 +55,6 @@ Describe aquí las configuraciones iniciales del **EPSON T3-401S**, cómo se def
 
 ## 3.- Movimientos manuales (articulaciones, cartesianos, traslación y rotación)
 
-Explica el procedimiento paso a paso y los controles/teclas utilizados en **EPSON RC+ 7.0** (y/o *Teach Pendant* / *Jog & Teach*) para realizar movimientos manuales en el **EPSON T3-401S**:
-
 1. **Condiciones previas y seguridad**: verificar área libre, modo de operación/potencia segura (*Low Power* al hacer *jogging*) y conexión activa con el controlador.
 2. **Movimiento por articulaciones (*Joint*)**: seleccionar el modo articular y usar los controles `+` / `-` de cada eje para mover las articulaciones de forma independiente.
 3. **Cambio a modo cartesiano (*World / Tool / Local*)**: cambiar el sistema de coordenadas de *Joint* a cartesiano desde el panel de *Jog & Teach* (o control correspondiente).
