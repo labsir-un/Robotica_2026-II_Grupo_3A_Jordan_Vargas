@@ -91,11 +91,6 @@ Detalla los niveles de velocidad disponibles para el movimiento manual en **EPSO
 | Ventajas | Control nativo completo, manejo directo de E/S y parámetros EPSON | Versatilidad multimarca, scripting rápido en Python | Alta fidelidad de controlador y lógica ABB |
 | Limitaciones | Exclusivo del ecosistema EPSON | Diferencias posibles de tiempos/instrucciones frente al controlador nativo | Exclusivo de robots ABB; mayor consumo de recursos |
 
-**¿Qué significa para nosotros cada herramienta?**
-- **EPSON RC+ 7.0**: *completa tu análisis personal/grupal.*
-- **RoboDK**: *completa tu análisis personal/grupal.*
-- **RobotStudio**: *completa tu análisis personal/grupal.*
-
 ---
 
 ## 7.- Diseño del gripper neumático por vacío y E/S digitales
