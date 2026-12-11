@@ -106,7 +106,7 @@ flowchart LR
 
 ---
 
-## 8.- Diagrama de flujo de la rutina (patrón de caballo en cubeta 6x5)
+## 8.- Diagrama de flujo de la rutina patrón de caballo en cubeta 6x5
 
 flowchart TD
     A([Inicio: Function main]) --> B[Motor On<br/>Power High]
