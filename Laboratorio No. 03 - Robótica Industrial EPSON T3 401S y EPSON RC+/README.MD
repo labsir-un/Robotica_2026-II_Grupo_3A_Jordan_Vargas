@@ -166,6 +166,6 @@ flowchart TD
 
 ## 10.- Código de la rutina, anexos y videos
 
-
+El código se encuentra en la [siguiente carpeta](Codigo) .
 
 ---
