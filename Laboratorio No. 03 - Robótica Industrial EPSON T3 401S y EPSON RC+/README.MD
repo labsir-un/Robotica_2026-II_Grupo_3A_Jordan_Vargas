@@ -40,12 +40,12 @@ Comparación de capacidades técnicas y aplicaciones entre el manipulador SCARA 
 
 Describe aquí las configuraciones iniciales del **EPSON T3-401S**, cómo se define y verifica la posición de **Home** (por ejemplo, mediante pulsos de encoder / *Robot Manager* / *Jog & Teach* en EPSON RC+ 7.0), su propósito frente a la operación segura y los valores registrados de cada articulación.
 
-| Articulación | Posición Home (ej. pulsos / ° / mm) | Observaciones |
+| Articulación | Posición Home (pulsos) | Orden de Movimiento |
 | --- | --- | --- |
-| Eje 1 (J1) | *Completar valor* | *Rotación brazo 1* |
-| Eje 2 (J2) | *Completar valor* | *Rotación antebrazo* |
-| Eje 3 (Z) | *Completar valor* | *Desplazamiento vertical* |
-| Eje 4 (U) | *Completar valor* | *Rotación del eje Z / herramienta* |
+| Eje 1 (J1) | 204800 | 2 |
+| Eje 2 (J2) | 0 | 2 |
+| Eje 3 (Z) | 0 | 1 |
+| Eje 4 (U) | 0 | 2 |
 
 <p align="center">
   <img src="imagenes/home_t3_401s.jpeg" alt="Configuración Home EPSON T3-401S" width="360">
