@@ -155,3 +155,15 @@ flowchart TD
     J -.-> P
     E -.-> X
 ```
+
+---
+
+## 9.- Plano de planta
+
+---
+
+## 10.- Código de la rutina, anexos y videos
+
+
+
+---
