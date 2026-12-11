@@ -103,6 +103,50 @@ Describe el diseño del gripper neumático por vacío para manipular los huevos 
 
 ```mermaid
 flowchart LR
+
+---
+
+## 8.- Diagrama de flujo de la rutina (patrón de caballo en cubeta 6x5)
+
+flowchart TD
+    A([Inicio: Function main]) --> B[Motor On<br/>Power High]
+    B --> C[Accel 50, 50<br/>Speed 50]
+    C --> D["Definir Pallet 1:<br/>Origen, PuntoX, PuntoY<br/>6 columnas x 5 filas"]
+    D --> E[[Call CargarRutas]]
+    E --> F[Off DO_09<br/>Vacío apagado]
+    F --> G[Home]
+    G --> H["i = 1"]
+    H --> I{"i ≤ 29 ?"}
+
+    I -- Sí --> J[["Call MoverHuevo<br/>RutaA(i) → RutaA(i+1)"]]
+    J --> K[["Call MoverHuevo<br/>RutaB(i) → RutaB(i+1)"]]
+    K --> L["i = i + 1"]
+    L --> I
+
+    I -- No --> M[Off DO_09<br/>Vacío apagado]
+    M --> N[Home]
+    N --> O([Fin])
+
+    subgraph MH [Function MoverHuevo: desde, hasta]
+        direction TB
+        P([Entrada: desde, hasta]) --> Q["Jump Pallet(1, desde)"]
+        Q --> R["On DO_09<br/>Succiona huevo"]
+        R --> S[Wait 0.5 s]
+        S --> T["Jump Pallet(1, hasta)"]
+        T --> U["Off DO_09<br/>Suelta huevo"]
+        U --> V[Wait 0.5 s]
+        V --> W([Fend: retorno])
+    end
+
+    subgraph CR [Function CargarRutas]
+        direction TB
+        X([Inicio]) --> Y["Cargar RutaA(1..30)<br/>Recorrido del huevo A<br/>1, 14, 25, 21, ... , 23"]
+        Y --> Z["Cargar RutaB(1..30)<br/>Recorrido del huevo B<br/>30, 17, 6, 10, ... , 8"]
+        Z --> AA([Fend: retorno])
+    end
+
+    J -.-> P
+    E -.-> X
     A["Fuente de aire / Vacío"] --> B["Regulador / Filtro"]
     B --> C["Válvula Solenoide (Controlada por DO)"]
     C --> D["Ventosa sobre Huevo"]
