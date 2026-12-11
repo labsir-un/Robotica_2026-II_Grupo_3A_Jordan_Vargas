@@ -160,6 +160,8 @@ flowchart TD
 
 ## 9.- Plano de planta
 
+![Plano de planta](<Imágenes/Plano de planta.PNG>)
+
 ---
 
 ## 10.- Código de la rutina, anexos y videos
