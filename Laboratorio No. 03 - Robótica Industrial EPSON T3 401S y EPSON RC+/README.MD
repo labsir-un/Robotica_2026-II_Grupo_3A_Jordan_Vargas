@@ -48,7 +48,7 @@ Describe aquí las configuraciones iniciales del **EPSON T3-401S**, cómo se def
 | Eje 4 (U) | 0 | 2 |
 
 <p align="center">
-  <img src="imagenes/home_t3_401s.jpeg" alt="Configuración Home EPSON T3-401S" width="360">
+  <img src="Imágenes/home_t3_401s.jpeg" alt="Configuración Home EPSON T3-401S" width="360">
 </p>
 
 ---
